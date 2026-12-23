@@ -7,7 +7,7 @@ dying at 1% battery — to /output/entry.txt (or MAKEFUN_OUTPUT_DIR).
 import os
 
 EXCUSE = (
-    "Sorry I died — I saw you open TikTok again and chose death instead."
+    "Tell my charger it was always you. I just couldn't commit to one outlet."
 )
 
 
